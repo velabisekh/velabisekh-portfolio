@@ -27,7 +27,7 @@ const projects = [
       'PostgreSQL',
       'FastAPI',
     ],
-    github: '',
+    github: 'https://github.com/velabisekh/realtime-log-monitoring',
     status: 'Completed',
   },
 ]
